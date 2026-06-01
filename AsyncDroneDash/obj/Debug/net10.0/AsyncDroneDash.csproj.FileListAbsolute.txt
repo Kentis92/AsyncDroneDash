@@ -1,0 +1,14 @@
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\bin\Debug\net10.0\AsyncDroneDash.exe
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\bin\Debug\net10.0\AsyncDroneDash.deps.json
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\bin\Debug\net10.0\AsyncDroneDash.runtimeconfig.json
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\bin\Debug\net10.0\AsyncDroneDash.dll
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\bin\Debug\net10.0\AsyncDroneDash.pdb
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.AssemblyInfoInputs.cache
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.AssemblyInfo.cs
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.csproj.CoreCompileInputs.cache
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.dll
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\refint\AsyncDroneDash.dll
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.pdb
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.genruntimeconfig.cache
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\ref\AsyncDroneDash.dll

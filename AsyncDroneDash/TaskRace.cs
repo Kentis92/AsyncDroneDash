@@ -28,6 +28,7 @@ public static class TaskRace
             catch (Exception ex)
             {
                 tcs1.SetException(ex);
+                return;
             }
         });
 
@@ -55,6 +56,7 @@ public static class TaskRace
             catch (Exception ex)
             {
                 tcs2.SetException(ex);
+                return;
             }
         });
 
@@ -75,6 +77,23 @@ public static class TaskRace
             }
         }
 
-        Console.WriteLine("All drones finished");
+bool alphaSuccess = tcs1.Task.Status == TaskStatus.RanToCompletion;
+bool bravoSuccess = tcs2.Task.Status == TaskStatus.RanToCompletion;
+
+Console.WriteLine();
+
+if (alphaSuccess && bravoSuccess)
+    {
+    Console.WriteLine("All drones finished successfully");    }
+    else
+    {
+        Console.WriteLine("Race ended with failures:");
+
+    if (!alphaSuccess)
+        Console.WriteLine($"- Alpha failed: {tcs1.Task.Exception?.InnerException?.Message}");
+
+    if (!bravoSuccess)
+        Console.WriteLine($"- Bravo failed: {tcs2.Task.Exception?.InnerException?.Message}");
+}
     }
 }

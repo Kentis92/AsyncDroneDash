@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AsyncDroneDash")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a28a4f5747dc144390e752e516e9690b9e5da91")]
 [assembly: System.Reflection.AssemblyProductAttribute("AsyncDroneDash")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AsyncDroneDash")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

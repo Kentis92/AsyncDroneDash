@@ -12,3 +12,4 @@ C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\D
 C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.pdb
 C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.genruntimeconfig.cache
 C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\ref\AsyncDroneDash.dll
+C:\Users\Bruker\github_newexample\Drone Race\AsyncDroneDash\AsyncDroneDash\obj\Debug\net10.0\AsyncDroneDash.sourcelink.json
